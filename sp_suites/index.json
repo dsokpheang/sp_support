@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-02T10:35:36Z",
+  "generated": "2026-12-16T19:24:38Z",
   "apps": [
     {
       "package": "com.sp.files",
@@ -9,7 +9,7 @@
       "versionCode": 66,
       "file": "sp.files.v1.2.0.66.apk",
       "size": 280109,
-      "sha256": "d940ed041d81437f441b5f9a2375e4a008a2652e78ab7ec442374b417b7883f5"
+      "sha256": "2b10ee94227a43fd2c88fdbb4623bbd752a04d0566c4adcf391da35f7261c039"
     },
     {
       "package": "com.sp.kit",
@@ -17,8 +17,8 @@
       "versionName": "1.5.4",
       "versionCode": 651,
       "file": "sp.kit.v1.5.4.651.apk",
-      "size": 4362896,
-      "sha256": "24ba75e1436a3d45676dd1eb9bd1530d73260e667187055c7a501b8f200fd794"
+      "size": 4342416,
+      "sha256": "bd3ec9885b0f60b45d1773a95cc9e9be82a3f1434f6971643722d37771c58a09"
     },
     {
       "package": "com.sp.map",
@@ -27,7 +27,7 @@
       "versionCode": 216,
       "file": "sp.map.v1.3.4.216.apk",
       "size": 2594329,
-      "sha256": "72cb858b115232be55bc0e5b109a342d4be8abc5ed5d77dd7038f702b32d47ed"
+      "sha256": "57443692b5b62f21e2d241897d1d6b4ea35ee49eca2858e1ce87f786d82ca1cd"
     },
     {
       "package": "com.sp.store",
@@ -36,7 +36,7 @@
       "versionCode": 83,
       "file": "sp.store.v1.2.1.83.apk",
       "size": 226865,
-      "sha256": "5cf3d4103b5bd22b748e2dd74487e1de3bb2f78a04cf6051fdfd711ed5cd021a"
+      "sha256": "c2918e9c3a533ed372465f223c565338b26c5f62eccfedbc34975b6f5056f4d9"
     }
   ],
   "microg": [
@@ -120,7 +120,7 @@
       "versionCode": 91,
       "file": "sp.carplay.v1.2.0.91.apk",
       "size": 1932798,
-      "sha256": "8e195506a8378623a3daaabbc6a3d82cce265d9ecb3064be64dcff40e373da04"
+      "sha256": "21a5db99b7c21ce3d9568886f8d8ff0e50aa41d731506d457c3c57363b260e53"
     },
     {
       "package": "com.sp.mazdahelper",
@@ -129,7 +129,7 @@
       "versionCode": 1,
       "file": "sp.mazda.helper.v1.0.0.1.apk",
       "size": 120303,
-      "sha256": "fad5c9edfd1a8f1c7661bcb0d72523a0519656472dd0fd7148788b70dc45dcf8"
+      "sha256": "8e07afc4073acc6bd57c2a7feec73b4ff4c2417b5e70ed64d73cacf5c2cbfff1"
     }
   ],
   "external": [
