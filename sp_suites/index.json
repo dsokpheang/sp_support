@@ -1,56 +1,56 @@
 {
   "schema": 1,
-  "generated": "2026-12-16T19:24:38Z",
+  "generated": "2026-12-18T19:40:01Z",
   "apps": [
     {
       "package": "com.sp.files",
       "label": "SP Files",
-      "versionName": "1.2.0",
-      "versionCode": 66,
-      "file": "sp.files.v1.2.0.66.apk",
+      "versionName": "1.2.1",
+      "versionCode": 67,
+      "file": "sp.files.v1.2.1.67.apk",
       "size": 280109,
-      "sha256": "2b10ee94227a43fd2c88fdbb4623bbd752a04d0566c4adcf391da35f7261c039"
+      "sha256": "6356116ffcee157b996329b348904bd73c4c0d93182478372ab78a0c5628dd94"
     },
     {
       "package": "com.sp.kit",
       "label": "SP Kit",
-      "versionName": "1.5.4",
-      "versionCode": 651,
-      "file": "sp.kit.v1.5.4.651.apk",
+      "versionName": "1.5.6",
+      "versionCode": 653,
+      "file": "sp.kit.v1.5.6.653.apk",
       "size": 4342416,
-      "sha256": "bd3ec9885b0f60b45d1773a95cc9e9be82a3f1434f6971643722d37771c58a09"
+      "sha256": "8d7da960468f34cd19c72af2a3153d51d6c5c200394b955a3c4ea02766b6ea21"
     },
     {
       "package": "com.sp.map",
       "label": "SP Map",
-      "versionName": "1.3.4",
-      "versionCode": 216,
-      "file": "sp.map.v1.3.4.216.apk",
+      "versionName": "1.3.5",
+      "versionCode": 217,
+      "file": "sp.map.v1.3.5.217.apk",
       "size": 2594329,
-      "sha256": "57443692b5b62f21e2d241897d1d6b4ea35ee49eca2858e1ce87f786d82ca1cd"
+      "sha256": "35703d4ade6144c13fc82f0829a76c647cf145af3a8993e254d0fafd399c1c4b"
     },
     {
       "package": "com.sp.store",
       "label": "SP Store",
-      "versionName": "1.2.1",
-      "versionCode": 83,
-      "file": "sp.store.v1.2.1.83.apk",
+      "versionName": "1.2.2",
+      "versionCode": 84,
+      "file": "sp.store.v1.2.2.84.apk",
       "size": 226865,
-      "sha256": "c2918e9c3a533ed372465f223c565338b26c5f62eccfedbc34975b6f5056f4d9"
+      "sha256": "6452846f2c0275e7de36c6109172f13b270745fa11fd7d4476ad10f5e507e170"
     }
   ],
   "microg": [
     {
       "package": "app.revanced.android.gms",
       "label": "SP microG",
-      "versionName": "7.3.0.SP.13",
-      "versionCode": 255070317,
+      "versionName": "7.6.2.SP",
+      "versionCode": 255070343,
       "signer": "a6373cccc439d853fcfb80dd6d702d4db3b78f718ed4f4bde4fba2d791046913",
       "hw": false,
-      "file": "app.revanced.android.gms.v255070317.sp.apk",
-      "url": "https://github.com/dsokpheang/sp_support/releases/download/microg/app.revanced.android.gms.v255070317.sp.apk",
-      "size": 46478389,
-      "sha256": "eb6fc8b2da58dad612aba312fe82b18fd8fb522aebe5ff0277858411d69c8708"
+      "file": "app.revanced.android.gms.v255070343.sp.apk",
+      "url": "https://github.com/dsokpheang/sp_support/releases/download/microg/app.revanced.android.gms.v255070343.sp.apk",
+      "size": 47113763,
+      "sha256": "2785668ccb698b3229730dff3e9da37622446e9ad5a1881ea0496c93137ff0e4"
     },
     {
       "package": "com.android.vending",
@@ -81,46 +81,46 @@
     {
       "package": "app.morphe.android.apps.maps",
       "label": "Morphe Maps",
-      "versionName": "26.46.00.1016872485.SP.32",
-      "versionCode": 1068880538,
+      "versionName": "26.47.01.1022347503.SP",
+      "versionCode": 1068892692,
       "signer": "a6373cccc439d853fcfb80dd6d702d4db3b78f718ed4f4bde4fba2d791046913",
-      "file": "app.morphe.android.apps.maps.v1068880538.apk",
-      "url": "https://drive.usercontent.google.com/download?id=1WofbY-tLFeUe55XbrMwgtAWibQ4GOQBQ&export=download&confirm=t",
-      "size": 155857062,
-      "sha256": "c7ccbdbb58e0513477fba8226687f181186c9475fb67ab1f241b311584a2e577"
+      "file": "app.morphe.android.apps.maps.v1068892692.apk",
+      "url": "https://drive.usercontent.google.com/download?id=14cmGZcYFlazC0xzwcwiwBnznZGCHYxZ3&export=download&confirm=t",
+      "size": 156917649,
+      "sha256": "2af4766cdb30c8a9d78e74fb7550b9e726132bc403702394fb62f271828d99f3"
     },
     {
       "package": "app.morphe.android.apps.youtube.music",
       "label": "Morphe YT Music",
-      "versionName": "9.30.53.SP.9",
-      "versionCode": 93053249,
+      "versionName": "9.35.54.SP",
+      "versionCode": 93554240,
       "signer": "a6373cccc439d853fcfb80dd6d702d4db3b78f718ed4f4bde4fba2d791046913",
-      "file": "app.morphe.android.apps.youtube.music.v93053249.apk",
-      "url": "https://drive.usercontent.google.com/download?id=1T_Jz7XMnAcAFVRoWqK5S-F3lCWHRVAwO&export=download&confirm=t",
-      "size": 81366514,
-      "sha256": "153b2e0ac554c94422f1191504235faad1c57d64867c931f2de7a04acb1eccdb"
+      "file": "app.morphe.android.apps.youtube.music.v93554240.apk",
+      "url": "https://drive.usercontent.google.com/download?id=1BFJY-4GFMQy1NEgyb4BKhX6nppnD3hlJ&export=download&confirm=t",
+      "size": 83268311,
+      "sha256": "d19372cca45b666e7f83c9d7bd72de3c42e6bbf21cc609f6cf91bfc6f2551e39"
     },
     {
       "package": "app.morphe.android.youtube",
       "label": "Morphe YouTube",
-      "versionName": "21.23.492.SP.9",
-      "versionCode": 1561177010,
+      "versionName": "21.35.448.SP",
+      "versionCode": 1561295329,
       "signer": "a6373cccc439d853fcfb80dd6d702d4db3b78f718ed4f4bde4fba2d791046913",
-      "file": "app.morphe.android.youtube.v1561177010.apk",
-      "url": "https://drive.usercontent.google.com/download?id=1TJM_rehbuFxZFvHdHDE5L2S9Pl-qNMOg&export=download&confirm=t",
-      "size": 114839520,
-      "sha256": "6c01925b3491775e2f68a3b3b28791cb24e9afc1ccad7a1cc3cdebdeabc86200"
+      "file": "app.morphe.android.youtube.v1561295329.apk",
+      "url": "https://drive.usercontent.google.com/download?id=1-8kt_AJQfa6dhIElzxiQA7pWz-j-jytG&export=download&confirm=t",
+      "size": 116581392,
+      "sha256": "bc24d22999a4a5f389fef15e9a6b08a8c2051ee56248edd8f3f72eef95adc913"
     }
   ],
   "optional": [
     {
       "package": "com.sp.carplay",
       "label": "SP CarPlay",
-      "versionName": "1.2.0",
-      "versionCode": 91,
-      "file": "sp.carplay.v1.2.0.91.apk",
+      "versionName": "1.2.1",
+      "versionCode": 92,
+      "file": "sp.carplay.v1.2.1.92.apk",
       "size": 1932798,
-      "sha256": "21a5db99b7c21ce3d9568886f8d8ff0e50aa41d731506d457c3c57363b260e53"
+      "sha256": "f0901a74afbed80ab1abd1dc6f78914315728e2c74bab1eb8f889aeddd9e84fa"
     },
     {
       "package": "com.sp.mazdahelper",
@@ -136,13 +136,13 @@
     {
       "package": "com.music.bitchord",
       "label": "BitChord",
-      "versionName": "1.9.1.SP.5",
-      "versionCode": 44,
+      "versionName": "1.11.1.SP.5",
+      "versionCode": 52,
       "signer": "a6373cccc439d853fcfb80dd6d702d4db3b78f718ed4f4bde4fba2d791046913",
-      "file": "com.music.bitchord.v44.apk",
-      "url": "https://drive.usercontent.google.com/download?id=1ZtZKyGoQCp7saGQdNhg43RHgfu6Ce4bO&export=download&confirm=t",
-      "size": 90150424,
-      "sha256": "e02adb903acec80a03491566b1b75416348e7bdbaa15327a09ea62efcef6c0e1"
+      "file": "com.music.bitchord.v52.apk",
+      "url": "https://drive.usercontent.google.com/download?id=1Cz783oqTiQStGc8nuZNOWbyFSWAU7ca6&export=download&confirm=t",
+      "size": 51476108,
+      "sha256": "b648c22c8f9f67079acc8e437cde4388f4f961d94c1891761a5bff44fd0c4bd8"
     },
     {
       "package": "app.netmirror.newtv",
