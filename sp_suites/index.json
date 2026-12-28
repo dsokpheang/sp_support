@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-28T01:50:52Z",
+  "generated": "2026-12-28T11:23:38Z",
   "apps": [
     {
       "package": "com.sp.files",
@@ -14,20 +14,20 @@
     {
       "package": "com.sp.kb",
       "label": "SP KB",
-      "versionName": "1.0.0",
-      "versionCode": 1,
-      "file": "sp.kb.v1.0.0.1.apk",
-      "size": 497614,
-      "sha256": "2465db7426111258260952b7acbbf7954e483f75626980799ed6872c1deb5ee9"
+      "versionName": "1.0.2",
+      "versionCode": 3,
+      "file": "sp.kb.v1.0.2.3.apk",
+      "size": 501710,
+      "sha256": "ff581dc09277345f146b84f07eda877539ede00883225e3e83f1bbaac4fa7167"
     },
     {
       "package": "com.sp.kit",
       "label": "SP Kit",
-      "versionName": "1.5.35",
-      "versionCode": 682,
-      "file": "sp.kit.v1.5.35.682.apk",
-      "size": 4363037,
-      "sha256": "4dee2d312ac9b1968554f661e58763d5740298e023c304a69a6284beb8b2423a"
+      "versionName": "1.5.40",
+      "versionCode": 687,
+      "file": "sp.kit.v1.5.40.687.apk",
+      "size": 4375325,
+      "sha256": "8bb18ac612aa1bc9f36f696c2b41f23677686346c62d826a5753f2ba39a8f492"
     },
     {
       "package": "com.sp.map",
@@ -146,13 +146,13 @@
     {
       "package": "app.morphe.android.apps.maps",
       "label": "Morphe Maps",
-      "versionName": "26.47.01.1022347503.SP.3",
-      "versionCode": 1068892695,
+      "versionName": "26.47.01.1022347503.SP.5",
+      "versionCode": 1068892697,
       "signer": "a6373cccc439d853fcfb80dd6d702d4db3b78f718ed4f4bde4fba2d791046913",
-      "file": "app.morphe.android.apps.maps.v1068892695.apk",
-      "url": "https://drive.usercontent.google.com/download?id=1JqH-F8od7mfWfV59GpOvBZh7lcerWQtt&export=download&confirm=t",
+      "file": "app.morphe.android.apps.maps.v1068892697.apk",
+      "url": "https://drive.usercontent.google.com/download?id=1MiMTSyAG5-f-NqRM8q60zRsJN2IxfH8s&export=download&confirm=t",
       "size": 155934681,
-      "sha256": "060be7148a61f7ccaf0cc671c6888959382312a07a45d114c6762c14ab5d5c3b"
+      "sha256": "b586879f19dd7bd24d1a9777dbe07bad05ba0d00878b3eea4c38886c93898bdf"
     },
     {
       "package": "app.morphe.android.apps.youtube.music",
