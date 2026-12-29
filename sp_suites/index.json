@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "generated": "2026-12-29T07:45:30Z",
+  "generated": "2026-12-29T18:17:11Z",
   "apps": [
     {
       "package": "com.sp.files",
       "label": "SP Files",
-      "versionName": "1.2.11",
-      "versionCode": 77,
-      "file": "sp.files.v1.2.11.77.apk",
-      "size": 317114,
-      "sha256": "97a03b9dcd8d61351d5c27310dede26c3a8e8ee8902a0354f39e104cc55631a2"
+      "versionName": "1.2.12",
+      "versionCode": 78,
+      "file": "sp.files.v1.2.12.78.apk",
+      "size": 325306,
+      "sha256": "5beaa9260d5212c860c92fa9bdf3f207f15842e88aa96adb756fd3dda760ee4f"
     },
     {
       "package": "com.sp.kb",
@@ -23,11 +23,11 @@
     {
       "package": "com.sp.kit",
       "label": "SP Kit",
-      "versionName": "1.5.80",
-      "versionCode": 727,
-      "file": "sp.kit.v1.5.80.727.apk",
-      "size": 4432669,
-      "sha256": "c9a40dcd6909992feee851b0a379ead4f35a90beb30836db6ebcee7398859940"
+      "versionName": "1.5.98",
+      "versionCode": 745,
+      "file": "sp.kit.v1.5.98.745.apk",
+      "size": 4506467,
+      "sha256": "a3e6256e7086ee7969bae7416c88d739ac3d788d6c91a392121decbf3a9b9d08"
     },
     {
       "package": "com.sp.map",
@@ -41,11 +41,11 @@
     {
       "package": "com.sp.media",
       "label": "SP Media",
-      "versionName": "1.2.9",
-      "versionCode": 79,
-      "file": "sp.media.v1.2.9.79.apk",
-      "size": 1005965,
-      "sha256": "c4d97462c4abb56777cf6a8152320ecd084a88f2fb365687b1e4ea3f941ed592"
+      "versionName": "1.2.16",
+      "versionCode": 86,
+      "file": "sp.media.v1.2.16.86.apk",
+      "size": 1039148,
+      "sha256": "34384b2ee391a0184fda5cf5673b65d7f7d459aac2efa44f16f10bb73d60d7ae"
     },
     {
       "package": "com.sp.store",
@@ -199,11 +199,11 @@
     {
       "package": "com.sp.home",
       "label": "SP Home",
-      "versionName": "1.2.56",
-      "versionCode": 134,
-      "file": "sp.home.v1.2.56.134.apk",
+      "versionName": "1.2.57",
+      "versionCode": 135,
+      "file": "sp.home.v1.2.57.135.apk",
       "size": 304889,
-      "sha256": "2269da61a00b0266f00dcd993713d87e89ad3940bc80dd3193d65bf24a873099"
+      "sha256": "04e6723bc6547aaeca5ef9ef559948ae8d5182953bdb66ef68b3443c32f0b755"
     },
     {
       "package": "com.sp.mazdahelper",
