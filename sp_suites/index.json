@@ -1,42 +1,42 @@
 {
   "schema": 1,
-  "generated": "2026-12-29T18:31:40Z",
+  "generated": "2026-12-30T18:27:37Z",
   "apps": [
     {
       "package": "com.sp.files",
       "label": "SP Files",
-      "versionName": "1.2.12",
-      "versionCode": 78,
-      "file": "sp.files.v1.2.12.78.apk",
+      "versionName": "1.2.16",
+      "versionCode": 82,
+      "file": "sp.files.v1.2.16.82.apk",
       "size": 325306,
-      "sha256": "5beaa9260d5212c860c92fa9bdf3f207f15842e88aa96adb756fd3dda760ee4f"
+      "sha256": "68981996add2363d81808cf402ecdf2df889e4f7d2cfbdc4ae8d806b754f6d70"
     },
     {
       "package": "com.sp.kb",
       "label": "SP KB",
-      "versionName": "1.0.13",
-      "versionCode": 14,
-      "file": "sp.kb.v1.0.13.14.apk",
-      "size": 509902,
-      "sha256": "522dc05a459e2267d53270297ad0486c24504e77ad6caea9504ad47eb413523e"
+      "versionName": "1.0.19",
+      "versionCode": 20,
+      "file": "sp.kb.v1.0.19.20.apk",
+      "size": 518094,
+      "sha256": "9215e9c3e389571da809ff5c4835844e7f3e14b6384f50054ff54a1055040587"
     },
     {
       "package": "com.sp.kit",
       "label": "SP Kit",
-      "versionName": "1.5.98",
-      "versionCode": 745,
-      "file": "sp.kit.v1.5.98.745.apk",
-      "size": 4506467,
-      "sha256": "a3e6256e7086ee7969bae7416c88d739ac3d788d6c91a392121decbf3a9b9d08"
+      "versionName": "1.5.107",
+      "versionCode": 754,
+      "file": "sp.kit.v1.5.107.754.apk",
+      "size": 4526947,
+      "sha256": "801c75228b0e7201a8797d1b04be0d16b8e3095258d19d7567066307dfbb4eb0"
     },
     {
       "package": "com.sp.map",
       "label": "SP Map",
-      "versionName": "1.3.67",
-      "versionCode": 281,
-      "file": "sp.map.v1.3.67.281.apk",
-      "size": 11801420,
-      "sha256": "980d39089d72765c5beffb4f1da4cac4f6a375696eab78e9930ec6d449d0f853"
+      "versionName": "1.3.72",
+      "versionCode": 286,
+      "file": "sp.map.v1.3.72.286.apk",
+      "size": 11805516,
+      "sha256": "6cbfb285633b1b495209f3c07c9e59d2988b582a6f36a2407fefb2b5c73445a3"
     },
     {
       "package": "com.sp.media",
@@ -146,29 +146,29 @@
     {
       "package": "com.sp.carplay",
       "label": "SP CarPlay",
-      "versionName": "1.3.5",
-      "versionCode": 108,
-      "file": "sp.carplay.v1.3.5.108.apk",
-      "size": 2365866,
-      "sha256": "4f8d4616d17a6c55a908f005b914bb84eae594fb895c0ae2e565c5032424abfa"
+      "versionName": "1.3.8",
+      "versionCode": 111,
+      "file": "sp.carplay.v1.3.8.111.apk",
+      "size": 2365946,
+      "sha256": "10b9a7b6476a9b9c201f5432e93a6e737fafe559b9e76f49bee0573df86926d7"
     },
     {
       "package": "com.sp.cast",
       "label": "SP Cast",
-      "versionName": "1.2.40",
-      "versionCode": 118,
-      "file": "sp.cast.v1.2.40.118.apk",
-      "size": 206523,
-      "sha256": "dcc8ecf20f07f3954f49aa573b3e56d6003ec08cf50a263dfc302940b5d13cf9"
+      "versionName": "1.2.47",
+      "versionCode": 125,
+      "file": "sp.cast.v1.2.47.125.apk",
+      "size": 210619,
+      "sha256": "5b6125b35399442866c99ca08171521cfd64a1b6d329ad5e1f1b3aaf6291bb81"
     },
     {
       "package": "com.sp.home",
       "label": "SP Home",
-      "versionName": "1.2.57",
-      "versionCode": 135,
-      "file": "sp.home.v1.2.57.135.apk",
-      "size": 304889,
-      "sha256": "04e6723bc6547aaeca5ef9ef559948ae8d5182953bdb66ef68b3443c32f0b755"
+      "versionName": "1.2.61",
+      "versionCode": 139,
+      "file": "sp.home.v1.2.61.139.apk",
+      "size": 308985,
+      "sha256": "e89693c7d16e1dff66f2ef58ebb303ab7e49d15c058625be8e8a6b50674f4bad"
     },
     {
       "package": "com.sp.mazdahelper",
@@ -182,11 +182,11 @@
     {
       "package": "com.sp.splitscreen",
       "label": "SP Split Screen",
-      "versionName": "1.2.10",
-      "versionCode": 54,
-      "file": "sp.split.screen.v1.2.10.54.apk",
-      "size": 136828,
-      "sha256": "87157f8936467516d9a0ca55738fb70475acfbb41e8e43fa6b91d165e9cda4c1"
+      "versionName": "1.2.11",
+      "versionCode": 55,
+      "file": "sp.split.screen.v1.2.11.55.apk",
+      "size": 149116,
+      "sha256": "cbc5109ff6467d661998c1535810ff064ba58fc4dbf033ca5a7da8527bb6aa11"
     }
   ],
   "external": [
