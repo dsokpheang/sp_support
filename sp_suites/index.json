@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-30T18:27:37Z",
+  "generated": "2026-12-30T18:53:01Z",
   "apps": [
     {
       "package": "com.sp.files",
@@ -23,20 +23,20 @@
     {
       "package": "com.sp.kit",
       "label": "SP Kit",
-      "versionName": "1.5.107",
-      "versionCode": 754,
-      "file": "sp.kit.v1.5.107.754.apk",
+      "versionName": "1.5.109",
+      "versionCode": 756,
+      "file": "sp.kit.v1.5.109.756.apk",
       "size": 4526947,
-      "sha256": "801c75228b0e7201a8797d1b04be0d16b8e3095258d19d7567066307dfbb4eb0"
+      "sha256": "155b18a1a309c0759b80edd34345b4b35b255859d1b5be098447647d61ff414b"
     },
     {
       "package": "com.sp.map",
       "label": "SP Map",
-      "versionName": "1.3.72",
-      "versionCode": 286,
-      "file": "sp.map.v1.3.72.286.apk",
+      "versionName": "1.3.73",
+      "versionCode": 287,
+      "file": "sp.map.v1.3.73.287.apk",
       "size": 11805516,
-      "sha256": "6cbfb285633b1b495209f3c07c9e59d2988b582a6f36a2407fefb2b5c73445a3"
+      "sha256": "293e187f3f69beee5ac57d9a3ae2651fafd71c1bd9b022d1be3d49d7ada26e14"
     },
     {
       "package": "com.sp.media",
@@ -61,14 +61,14 @@
     {
       "package": "app.morphe.android.gms",
       "label": "SP microG",
-      "versionName": "8.0.1.SP",
-      "versionCode": 255070354,
+      "versionName": "8.0.1.SP.1",
+      "versionCode": 255070355,
       "signer": "a6373cccc439d853fcfb80dd6d702d4db3b78f718ed4f4bde4fba2d791046913",
       "hw": false,
-      "file": "app.morphe.android.gms.v255070354.sp.apk",
-      "url": "https://github.com/dsokpheang/sp_support/releases/download/microg/app.morphe.android.gms.v255070354.sp.apk",
+      "file": "app.morphe.android.gms.v255070355.sp.apk",
+      "url": "https://github.com/dsokpheang/sp_support/releases/download/microg/app.morphe.android.gms.v255070355.sp.apk",
       "size": 47095626,
-      "sha256": "5838d61bc53de6dea6c395870882656509f39ba9ac59df19d394bfa3d30af9e0"
+      "sha256": "50b2ea5c71c84861bbfba80cd5f1e66a26eff7da7b4ef9124fc8e7a58ae36d98"
     },
     {
       "package": "app.revanced.android.gms",
